@@ -1,0 +1,3798 @@
+{
+"consts": {
+"MAXGAGEPROPS": 15,
+"MAXSUBCATCHPROPS": 27,
+"MAXNODEPROPS": 21,
+"MAXLINKPROPS": 24,
+"MAXINFILPROPS": 5,
+"MAXPOLLUTPROPS": 9,
+"MAXLANDUSEPROPS": 3,
+"MAXAQUIFERPROPS": 12,
+"MAXBUPROPS": 4,
+"MAXWOPROPS": 4,
+"MAXOPTIONS": 42,
+"MAXPROPS": 42,
+"MAXCLASS": 34,
+"NOTES": 0,
+"OPTION": 1,
+"RAINGAGE": 2,
+"SUBCATCH": 3,
+"JUNCTION": 4,
+"OUTFALL": 5,
+"DIVIDER": 6,
+"STORAGE": 7,
+"CONDUIT": 8,
+"PUMP": 9,
+"ORIFICE": 10,
+"WEIR": 11,
+"OUTLET": 12,
+"MAPLABEL": 13,
+"CONTROLCURVE": 14,
+"DIVERSIONCURVE": 15,
+"PUMPCURVE": 16,
+"RATINGCURVE": 17,
+"SHAPECURVE": 18,
+"STORAGECURVE": 19,
+"TIDALCURVE": 20,
+"WEIRCURVE": 21,
+"TIMESERIES": 22,
+"PATTERN": 23,
+"TRANSECT": 24,
+"HYDROGRAPH": 25,
+"POLLUTANT": 26,
+"LANDUSE": 27,
+"AQUIFER": 28,
+"CONTROL": 29,
+"CLIMATE": 30,
+"SNOWPACK": 31,
+"LID": 32,
+"STREET": 33,
+"INLET": 34,
+"TEMPERATURE": 0,
+"EVAPORATION": 1,
+"WINDSPEED": 2,
+"SNOWMELT": 3,
+"ID_INDEX": 0,
+"X_INDEX": 1,
+"Y_INDEX": 2,
+"UP_INDEX": 1,
+"DN_INDEX": 2,
+"COMMENT_INDEX": 3,
+"TAG_INDEX": 4,
+"PROP_INDEX_OFFSET": 4,
+"GAGE_DATA_FORMAT": 5,
+"GAGE_DATA_FREQ": 6,
+"GAGE_SNOW_CATCH": 7,
+"GAGE_DATA_SOURCE": 8,
+"GAGE_TIME_SERIES": 9,
+"GAGE_SERIES_NAME": 10,
+"GAGE_DATA_FILE": 11,
+"GAGE_FILE_NAME": 12,
+"GAGE_STATION_NUM": 13,
+"GAGE_RAIN_UNITS": 14,
+"GAGE_FILE_PATH": 15,
+"SUBCATCH_RAINGAGE_INDEX": 5,
+"SUBCATCH_OUTLET_INDEX": 6,
+"SUBCATCH_AREA_INDEX": 7,
+"SUBCATCH_WIDTH_INDEX": 8,
+"SUBCATCH_SLOPE_INDEX": 9,
+"SUBCATCH_IMPERV_INDEX": 10,
+"SUBCATCH_IMPERV_N_INDEX": 11,
+"SUBCATCH_PERV_N_INDEX": 12,
+"SUBCATCH_IMPERV_DS_INDEX": 13,
+"SUBCATCH_PERV_DS_INDEX": 14,
+"SUBCATCH_PCTZERO_INDEX": 15,
+"SUBCATCH_ROUTE_TO_INDEX": 16,
+"SUBCATCH_PCT_ROUTED_INDEX": 17,
+"SUBCATCH_INFIL_INDEX": 18,
+"SUBCATCH_GWATER_INDEX": 19,
+"SUBCATCH_SNOWPACK_INDEX": 20,
+"SUBCATCH_LID_INDEX": 21,
+"SUBCATCH_LANDUSE_INDEX": 22,
+"SUBCATCH_LOADING_INDEX": 23,
+"SUBCATCH_CURBLENGTH_INDEX": 24,
+"SUBCATCH_N_PERV_PAT_INDEX": 25,
+"SUBCATCH_DS_PAT_INDEX": 26,
+"SUBCATCH_INFIL_PAT_INDEX": 27,
+"NODE_INFLOWS_INDEX": 5,
+"NODE_TREAT_INDEX": 6,
+"NODE_INVERT_INDEX": 7,
+"JUNCTION_MAX_DEPTH_INDEX": 8,
+"JUNCTION_INIT_DEPTH_INDEX": 9,
+"JUNCTION_SURCHARGE_DEPTH_INDEX": 10,
+"JUNCTION_PONDED_AREA_INDEX": 11,
+"OUTFALL_TIDE_GATE_INDEX": 8,
+"OUTFALL_ROUTETO_INDEX": 9,
+"OUTFALL_TYPE_INDEX": 10,
+"OUTFALL_FIXED_STAGE_HEADING": 11,
+"OUTFALL_FIXED_STAGE_INDEX": 12,
+"OUTFALL_TIDAL_HEADING": 13,
+"OUTFALL_TIDE_TABLE_INDEX": 14,
+"OUTFALL_TIME_SERIES_HEADING": 15,
+"OUTFALL_TIME_SERIES_INDEX": 16,
+"DIVIDER_MAX_DEPTH_INDEX": 8,
+"DIVIDER_INIT_DEPTH_INDEX": 9,
+"DIVIDER_SURCHARGE_DEPTH_INDEX": 10,
+"DIVIDER_PONDED_AREA_INDEX": 11,
+"DIVIDER_LINK_INDEX": 12,
+"DIVIDER_TYPE_INDEX": 13,
+"DIVIDER_CUTOFF_HEADING": 14,
+"DIVIDER_CUTOFF_INDEX": 15,
+"DIVIDER_TABULAR_HEADING": 16,
+"DIVIDER_TABLE_INDEX": 17,
+"DIVIDER_WEIR_HEADING": 18,
+"DIVIDER_QMIN_INDEX": 19,
+"DIVIDER_DMAX_INDEX": 20,
+"DIVIDER_QCOEFF_INDEX": 21,
+"STORAGE_MAX_DEPTH_INDEX": 8,
+"STORAGE_INIT_DEPTH_INDEX": 9,
+"STORAGE_SURCHARGE_DEPTH_INDEX": 10,
+"STORAGE_EVAP_FACTOR_INDEX": 11,
+"STORAGE_SEEPAGE_INDEX": 12,
+"STORAGE_GEOMETRY_INDEX": 13,
+"STORAGE_COEFF0_INDEX": 14,
+"STORAGE_COEFF1_INDEX": 15,
+"STORAGE_COEFF2_INDEX": 16,
+"STORAGE_ATABLE_INDEX": 17,
+"STORAGE_SUCTION_INDEX": 0,
+"STORAGE_KSAT_INDEX": 1,
+"STORAGE_IMDMAX_INDEX": 2,
+"CONDUIT_SHAPE_INDEX": 5,
+"CONDUIT_GEOM1_INDEX": 6,
+"CONDUIT_LENGTH_INDEX": 7,
+"CONDUIT_ROUGHNESS_INDEX": 8,
+"CONDUIT_INLET_HT_INDEX": 9,
+"CONDUIT_OUTLET_HT_INDEX": 10,
+"CONDUIT_INIT_FLOW_INDEX": 11,
+"CONDUIT_MAX_FLOW_INDEX": 12,
+"CONDUIT_ENTRY_LOSS_INDEX": 13,
+"CONDUIT_EXIT_LOSS_INDEX": 14,
+"CONDUIT_AVG_LOSS_INDEX": 15,
+"CONDUIT_SEEPAGE_INDEX": 16,
+"CONDUIT_CHECK_VALVE_INDEX": 17,
+"CONDUIT_CULVERT_INDEX": 18,
+"CONDUIT_INLET_INDEX": 19,
+"CONDUIT_GEOM2_INDEX": 20,
+"CONDUIT_GEOM3_INDEX": 21,
+"CONDUIT_GEOM4_INDEX": 22,
+"CONDUIT_BARRELS_INDEX": 23,
+"CONDUIT_TSECT_INDEX": 24,
+"CONDUIT_SLOPE_INDEX": 120,
+"PUMP_CURVE_INDEX": 5,
+"PUMP_STATUS_INDEX": 6,
+"PUMP_STARTUP_INDEX": 7,
+"PUMP_SHUTOFF_INDEX": 8,
+"ORIFICE_TYPE_INDEX": 5,
+"ORIFICE_SHAPE_INDEX": 6,
+"ORIFICE_HEIGHT_INDEX": 7,
+"ORIFICE_WIDTH_INDEX": 8,
+"ORIFICE_BOTTOM_HT_INDEX": 9,
+"ORIFICE_COEFF_INDEX": 10,
+"ORIFICE_FLAPGATE_INDEX": 11,
+"ORIFICE_ORATE_INDEX": 12,
+"WEIR_TYPE_INDEX": 5,
+"WEIR_HEIGHT_INDEX": 6,
+"WEIR_WIDTH_INDEX": 7,
+"WEIR_SLOPE_INDEX": 8,
+"WEIR_CREST_INDEX": 9,
+"WEIR_COEFF_INDEX": 10,
+"WEIR_FLAPGATE_INDEX": 11,
+"WEIR_CONTRACT_INDEX": 12,
+"WEIR_END_COEFF_INDEX": 13,
+"WEIR_SURCHARGE_INDEX": 14,
+"WEIR_COEFF_CURVE_INDEX": 15,
+"WEIR_ROADWAY_HEADING": 16,
+"WEIR_ROAD_WIDTH_INDEX": 17,
+"WEIR_ROAD_SURF_INDEX": 18,
+"WEIR_SHAPE_INDEX": 19,
+"OUTLET_CREST_INDEX": 5,
+"OUTLET_FLAPGATE_INDEX": 6,
+"OUTLET_TYPE_INDEX": 7,
+"OUTLET_FUNCTIONAL_HEADING": 8,
+"OUTLET_QCOEFF_INDEX": 9,
+"OUTLET_QEXPON_INDEX": 10,
+"OUTLET_TABULAR_HEADING": 11,
+"OUTLET_QTABLE_INDEX": 12,
+"POLLUT_UNITS_INDEX": 0,
+"POLLUT_RAIN_INDEX": 1,
+"POLLUT_GW_INDEX": 2,
+"POLLUT_II_INDEX": 3,
+"POLLUT_DWF_INDEX": 4,
+"POLLUT_INIT_INDEX": 5,
+"POLLUT_DECAY_INDEX": 6,
+"POLLUT_SNOW_INDEX": 7,
+"POLLUT_COPOLLUT_INDEX": 8,
+"POLLUT_FRACTION_INDEX": 9,
+"LANDUSE_CLEANING_INDEX": 0,
+"LANDUSE_AVAILABLE_INDEX": 1,
+"LANDUSE_LASTCLEAN_INDEX": 2,
+"NO_TEMP": 0,
+"TSERIES_TEMP": 1,
+"FILE_TEMP": 2,
+"CONSTANT_EVAP": 0,
+"TSERIES_EVAP": 1,
+"FILE_EVAP": 2,
+"MONTHLY_EVAP": 3,
+"TEMP_EVAP": 4,
+"EVAP_DRY_ONLY": 5,
+"RECOVERY": 6,
+"FILE_WINDSPEED": 0,
+"MONTHLY_WINDSPEED": 1,
+"HORTON_INFIL": 0,
+"MOD_HORTON_INFIL": 1,
+"GREEN_AMPT_INFIL": 2,
+"MOD_GREEN_AMPT_INFIL": 3,
+"CURVE_NUMBER_INFIL": 4,
+"PATTERN_MONTHLY": 0,
+"PATTERN_DAILY": 1,
+"PATTERN_HOURLY": 2,
+"PATTERN_WEEKEND": 3,
+"TABLE_STORAGE": 0,
+"TABLE_DIVIDER": 1,
+"TABLE_TIDAL": 2,
+"TABLE_PUMP": 3,
+"TABLE_OUTLET": 4,
+"TRANSECT_N_LEFT": 0,
+"TRANSECT_N_RIGHT": 1,
+"TRANSECT_N_CHANNEL": 2,
+"TRANSECT_X_LEFT": 3,
+"TRANSECT_X_RIGHT": 4,
+"TRANSECT_X_FACTOR": 5,
+"TRANSECT_Y_FACTOR": 6,
+"TRANSECT_L_FACTOR": 7,
+"TRANSECT_MAX_DEPTH": 8,
+"MAXTRANSECTPROPS": 8,
+"STREET_CROWN_WIDTH": 0,
+"STREET_CURB_HEIGHT": 1,
+"STREET_CROSS_SLOPE": 2,
+"STREET_ROUGHNESS": 3,
+"STREET_DEPRESSION": 4,
+"STREET_GUTTER_WIDTH": 5,
+"STREET_SIDES": 6,
+"STREET_BACK_WIDTH": 7,
+"STREET_BACK_SLOPE": 8,
+"STREET_BACK_ROUGHNESS": 9,
+"MAXSTREETPROPS": 9,
+"LABEL_TEXT_INDEX": 0,
+"ANCHOR_NODE_INDEX": 3,
+"METER_TYPE_INDEX": 4,
+"METER_ID_INDEX": 5,
+"COMPATIBILITY_INDEX": 0,
+"REPORT_CONTROLS_INDEX": 1,
+"REPORT_INPUT_INDEX": 2,
+"FLOW_UNITS_INDEX": 3,
+"INFILTRATION_INDEX": 4,
+"ROUTING_MODEL_INDEX": 5,
+"LINK_OFFSETS_INDEX": 6,
+"MIN_SLOPE_INDEX": 7,
+"ALLOW_PONDING_INDEX": 8,
+"SKIP_STEADY_INDEX": 9,
+"IGNORE_RAINFALL_INDEX": 10,
+"IGNORE_RDII_INDEX": 11,
+"IGNORE_SNOWMELT_INDEX": 12,
+"IGNORE_GRNDWTR_INDEX": 13,
+"IGNORE_ROUTING_INDEX": 14,
+"IGNORE_QUALITY_INDEX": 15,
+"START_DATE_INDEX": 16,
+"START_TIME_INDEX": 17,
+"REPORT_START_DATE_INDEX": 18,
+"REPORT_START_TIME_INDEX": 19,
+"END_DATE_INDEX": 20,
+"END_TIME_INDEX": 21,
+"SWEEP_START_INDEX": 22,
+"SWEEP_END_INDEX": 23,
+"DRY_DAYS_INDEX": 24,
+"REPORT_STEP_INDEX": 25,
+"WET_STEP_INDEX": 26,
+"DRY_STEP_INDEX": 27,
+"ROUTING_STEP_INDEX": 28,
+"RULE_STEP_INDEX": 29,
+"INERTIAL_DAMPING_INDEX": 30,
+"NORMAL_FLOW_LTD_INDEX": 31,
+"FORCE_MAIN_EQN_INDEX": 32,
+"SURCHARGE_METHOD_INDEX": 33,
+"VARIABLE_STEP_INDEX": 34,
+"LENGTHEN_STEP_INDEX": 35,
+"MIN_SURFAREA_INDEX": 36,
+"MAX_TRIALS_INDEX": 37,
+"HEAD_TOL_INDEX": 38,
+"SYS_FLOW_TOL_INDEX": 39,
+"LAT_FLOW_TOL_INDEX": 40,
+"MIN_ROUTE_STEP_INDEX": 41,
+"NUM_THREADS_INDEX": 42,
+"AS_INPUT": 0,
+"AS_OUTPUT": 1,
+"RAINFALL_FILE": 0,
+"RUNOFF_FILE": 1,
+"HOTSTART_FILE": 2,
+"RDII_FILE": 3,
+"INFLOWS_FILE": 4,
+"OUTFLOWS_FILE": 5,
+"ROUTING_FILE": 6,
+"MAXINTERVALS": 4,
+"AREA": 1,
+"WIDTH": 2,
+"SUBCATCHSLOPE": 3,
+"IMPERVIOUSNESS": 4,
+"LID_USAGE": 5,
+"TOTAL_PRECIP": 6,
+"TOTAL_EVAP": 7,
+"TOTAL_INFIL": 8,
+"TOTAL_RUNOFF": 9,
+"PEAK_RUNOFF": 10,
+"RUNOFF_COEFF": 11,
+"RAINFALL": 12,
+"SNOWDEPTH": 13,
+"EVAP": 14,
+"INFIL": 15,
+"RUNOFF": 16,
+"GW_FLOW": 17,
+"GW_ELEV": 18,
+"GW_MOIST": 19,
+"SUBCATCHQUAL": 20,
+"SUBCATCHVIEWS": 20,
+"SUBCATCHRPTVAR1": 6,
+"SUBCATCHOUTVAR1": 12,
+"INVERT": 1,
+"MAX_DEPTH": 2,
+"MAX_HGL": 3,
+"MAX_LATFLOW": 4,
+"TOT_LATFLOW": 5,
+"MAX_FLOODING": 6,
+"TOT_FLOODING": 7,
+"HRS_FLOODED": 8,
+"NODEDEPTH": 9,
+"HEAD": 10,
+"VOLUME": 11,
+"LATFLOW": 12,
+"INFLOW": 13,
+"OVERFLOW": 14,
+"NODEQUAL": 15,
+"NODEVIEWS": 15,
+"NODERPTVAR1": 2,
+"NODEOUTVAR1": 9,
+"DIAMETER": 1,
+"ROUGHNESS": 2,
+"LINKSLOPE": 3,
+"MAX_FLOW": 4,
+"MAX_VELOC": 5,
+"MAX_FULL": 6,
+"HRS_SURCH": 7,
+"HRS_CAP_LTD": 8,
+"FLOW": 9,
+"LINKDEPTH": 10,
+"VELOCITY": 11,
+"LINKVOLUME": 12,
+"CAPACITY": 13,
+"LINKQUAL": 14,
+"LINKVIEWS": 14,
+"LINKRPTVAR1": 4,
+"LINKOUTVAR1": 9,
+"SYS_TEMPERATURE": 0,
+"SYS_RAINFALL": 1,
+"SYS_SNOWDEPTH": 2,
+"SYS_INFIL": 3,
+"SYS_RUNOFF": 4,
+"SYS_DWFLOW": 5,
+"SYS_GWFLOW": 6,
+"SYS_IIFLOW": 7,
+"SYS_EXFLOW": 8,
+"SYS_INFLOW": 9,
+"SYS_FLOODING": 10,
+"SYS_OUTFLOW": 11,
+"SYS_STORAGE": 12,
+"SYS_EVAP": 13,
+"SYS_PET": 14,
+"SYSVIEWS": 14,
+"SYSOUTVAR1": 0,
+"FREE_OUTFALL": 0,
+"NORMAL_OUTFALL": 1,
+"FIXED_OUTFALL": 2,
+"TIDAL_OUTFALL": 3,
+"TIMESERIES_OUTFALL": 4,
+"CUTOFF_DIVIDER": 0,
+"TABULAR_DIVIDER": 1,
+"WEIR_DIVIDER": 2,
+"OVERFLOW_DIVIDER": 3
+},
+"tables": {
+"ObjectLabels": [
+"Title / Notes",
+"Option",
+"Rain Gage",
+"Subcatchment",
+"Junction",
+"Outfall",
+"Divider",
+"Storage Unit",
+"Conduit",
+"Pump",
+"Orifice",
+"Weir",
+"Outlet",
+"Label",
+"Control Curve",
+"Diversion Curve",
+"Pump Curve",
+"Rating Curve",
+"Shape Curve",
+"Storage Curve",
+"Tidal Curve",
+"Weir Curve",
+"Time Series",
+"Time Pattern",
+"Transect",
+"Unit Hydrograph",
+"Pollutant",
+"Land Use",
+"Aquifer",
+"Control Rule",
+"Climatology",
+"Snow Pack",
+"LID Control",
+"Street Section",
+"Inlet"
+],
+"OptionLabels": [
+"COMPATIBILITY",
+"REPORT_CONTROLS",
+"REPORT_INPUT",
+"FLOW_UNITS",
+"INFILTRATION",
+"FLOW_ROUTING",
+"LINK_OFFSETS",
+"MIN_SLOPE",
+"ALLOW_PONDING",
+"SKIP_STEADY_STATE",
+"IGNORE_RAINFALL",
+"IGNORE_RDII",
+"IGNORE_SNOWMELT",
+"IGNORE_GROUNDWATER",
+"IGNORE_ROUTING",
+"IGNORE_QUALITY",
+"START_DATE",
+"START_TIME",
+"REPORT_START_DATE",
+"REPORT_START_TIME",
+"END_DATE",
+"END_TIME",
+"SWEEP_START",
+"SWEEP_END",
+"DRY_DAYS",
+"REPORT_STEP",
+"WET_STEP",
+"DRY_STEP",
+"ROUTING_STEP",
+"RULE_STEP",
+"INERTIAL_DAMPING",
+"NORMAL_FLOW_LIMITED",
+"FORCE_MAIN_EQUATION",
+"SURCHARGE_METHOD",
+"VARIABLE_STEP",
+"LENGTHENING_STEP",
+"MIN_SURFAREA",
+"MAX_TRIALS",
+"HEAD_TOLERANCE",
+"SYS_FLOW_TOL",
+"LAT_FLOW_TOL",
+"MINIMUM_STEP",
+"THREADS"
+],
+"RaingageOptions": [
+"TIMESERIES",
+"FILE"
+],
+"RainUnits": [
+"IN",
+"MM"
+],
+"FlowUnitsOptions": [
+"CFS",
+"GPM",
+"MGD",
+"CMS",
+"LPS",
+"MLD"
+],
+"LinkOffsetsOptions": [
+"DEPTH",
+"ELEVATION"
+],
+"InfilOptions": [
+"HORTON",
+"MODIFIED_HORTON",
+"GREEN_AMPT",
+"MODIFIED_GREEN_AMPT",
+"CURVE_NUMBER"
+],
+"TempKeywords": [
+"TIMESERIES",
+"FILE",
+"WINDSPEED",
+"SNOWMELT",
+"ADC"
+],
+"TempUnitsKeywords": [
+"C10",
+"C",
+"F"
+],
+"EvapOptions": [
+"CONSTANT",
+"TIMESERIES",
+"FILE",
+"MONTHLY",
+"TEMPERATURE"
+],
+"SnowpackOptions": [
+"PLOWABLE",
+"IMPERVIOUS",
+"PERVIOUS",
+"REMOVAL"
+],
+"RoutingOptions": [
+"STEADY",
+"KINWAVE",
+"DYNWAVE"
+],
+"OldRoutingOptions": [
+"UF",
+"KW",
+"DW"
+],
+"DynWaveOptions": [
+"EULER",
+"PICARD",
+"HYBRID"
+],
+"ForceMainEqnOptions": [
+"H-W",
+"D-W"
+],
+"PumpTypes": [
+"TYPE1",
+"TYPE2",
+"TYPE3",
+"TYPE4"
+],
+"WeirTypes": [
+"TRANSVERSE",
+"SIDEFLOW",
+"V-NOTCH",
+"TRAPEZOIDAL",
+"ROADWAY"
+],
+"WeirShapes": [
+"RECT_OPEN",
+"RECT_OPEN",
+"TRIANGULAR",
+"TRAPEZOIDAL",
+"RECT_OPEN"
+],
+"PatternTypes": [
+"MONTHLY",
+"DAILY",
+"HOURLY",
+"WEEKEND"
+],
+"MapWords": [
+"DIMENSIONS",
+"UNITS"
+],
+"BackdropWords": [
+"FILE",
+"DIMENSIONS",
+"UNITS",
+"OFFSET",
+"SCALING"
+],
+"OutfallOptions": [
+"FREE",
+"NORMAL",
+"FIXED",
+"TIDAL",
+"TIMESERIES"
+],
+"DividerOptions": [
+"CUTOFF",
+"TABULAR",
+"WEIR",
+"OVERFLOW"
+],
+"CurveTypeOptions": [
+"CONTROL",
+"DIVERSION",
+"PUMP1",
+"PUMP2",
+"PUMP3",
+"PUMP4",
+"PUMP5",
+"RATING",
+"SHAPE",
+"STORAGE",
+"TIDAL",
+"WEIR"
+],
+"MonthLabels": [
+"All",
+"Jan",
+"Feb",
+"Mar",
+"Apr",
+"May",
+"Jun",
+"Jul",
+"Aug",
+"Sep",
+"Oct",
+"Nov",
+"Dec"
+],
+"ResponseTypes": [
+"Short",
+"Medium",
+"Long"
+],
+"IfaceFileTypes": [
+"RAINFALL",
+"RUNOFF",
+"RDII",
+"HOTSTART",
+"INFLOWS",
+"OUTFLOWS"
+],
+"DefRaingage": [
+"",
+"",
+"",
+"",
+"",
+"INTENSITY",
+"1:00",
+"1.0",
+"TIMESERIES",
+"",
+"",
+"",
+"",
+"*",
+"IN"
+],
+"DefSubcatch": [
+"",
+"",
+"",
+"",
+"",
+"*",
+"*",
+"5",
+"500",
+"0.5",
+"25",
+"0.01",
+"0.1",
+"0.05",
+"0.05",
+"25",
+"OUTLET",
+"100",
+"HORTON",
+"NO",
+"",
+"0",
+"0",
+"NONE",
+"0",
+"",
+"",
+""
+],
+"SubcatchPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ac)",
+" (ha)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (%)",
+" (%)"
+],
+[
+" (%)",
+" (%)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (in)",
+" (mm)"
+],
+[
+" (in)",
+" (mm)"
+],
+[
+" (%)",
+" (%)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+]
+],
+"DefJunction": [
+"",
+"",
+"",
+"",
+"",
+"NO",
+"NO",
+"0",
+"0",
+"0",
+"0",
+"0"
+],
+"JunctionPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft²)",
+" (m²)"
+]
+],
+"DefOutfall": [
+"",
+"",
+"",
+"",
+"",
+"NO",
+"NO",
+"0",
+"NO",
+"",
+"FREE",
+"",
+"0",
+"",
+"*",
+"",
+"*"
+],
+"OutfallPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+]
+],
+"DefDivider": [
+"",
+"",
+"",
+"",
+"",
+"NO",
+"NO",
+"0",
+"0",
+"0",
+"0",
+"0",
+"*",
+"CUTOFF",
+"",
+"0",
+"",
+"*",
+"",
+"0",
+"0",
+"0"
+],
+"DividerPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft²)",
+" (m²)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+]
+],
+"DefStorage": [
+"",
+"",
+"",
+"",
+"",
+"NO",
+"NO",
+"0",
+"5",
+"0",
+"0",
+"0",
+"NO",
+"FUNCTIONAL",
+"1000",
+"0",
+"0",
+""
+],
+"StoragePropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+]
+],
+"DefConduit": [
+"",
+"",
+"",
+"",
+"",
+"CIRCULAR",
+"1",
+"400",
+"0.01",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"NO",
+"",
+"NO",
+"0",
+"0",
+"0",
+"1",
+"",
+""
+],
+"ConduitPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (in/hr)",
+" (mm/hr)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+]
+],
+"DefPump": [
+"",
+"",
+"",
+"",
+"",
+"*",
+"ON",
+"0",
+"0"
+],
+"PumpPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+]
+],
+"DefOrifice": [
+"",
+"",
+"",
+"",
+"",
+"SIDE",
+"CIRCULAR",
+"1",
+"1",
+"0",
+"0.65",
+"NO",
+"0"
+],
+"OrificePropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+]
+],
+"DefWeir": [
+"",
+"",
+"",
+"",
+"",
+"TRANSVERSE",
+"1",
+"1",
+"0",
+"0",
+"3.33",
+"NO",
+"0",
+"0",
+"YES",
+"",
+"",
+"0",
+"PAVED",
+"RECT_OPEN"
+],
+"WeirPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+" (CFS)",
+" (CMS)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (CFS)",
+" (CMS)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+]
+],
+"DefOutlet": [
+"",
+"",
+"",
+"",
+"",
+"0",
+"NO",
+"FUNCTIONAL/DEPTH",
+"",
+"10.0",
+"0.5",
+"",
+"*"
+],
+"OutletPropUnits": [
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+" (ft)",
+" (m)"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"feet",
+"meters"
+],
+[
+"feet",
+"meters"
+],
+[
+"",
+""
+],
+[
+"",
+""
+]
+],
+"DefOptions": [
+"4",
+"NO",
+"NO",
+"CFS",
+"HORTON",
+"DYNWAVE",
+"DEPTH",
+"0",
+"NO",
+"NO",
+"NO",
+"NO",
+"NO",
+"NO",
+"NO",
+"NO",
+"",
+"",
+"",
+"",
+"",
+"06:00:00",
+"1/1",
+"12/31",
+"0",
+"00:15:00",
+"00:05:00",
+"01:00:00",
+"20",
+"00:00:00",
+"PARTIAL",
+"BOTH",
+"H-W",
+"EXTRAN",
+"75",
+"0",
+"0",
+"0",
+"0",
+"5",
+"5",
+"0.5",
+"1"
+],
+"DefPollutant": [
+"MG/L",
+"0",
+"0",
+"0",
+"0",
+"0",
+"NO",
+"",
+""
+],
+"DefStreet": [
+"30",
+"0.5",
+"2",
+"0.016",
+"0",
+"0",
+"2",
+"0",
+"0",
+"0"
+],
+"DefTransect": [
+"0.0",
+"0.0",
+"0.01",
+"0.0",
+"0.0",
+"0.0",
+"0.0",
+"0.0"
+],
+"DefHortonInfil": [
+"3.0",
+"0.5",
+"4",
+"7",
+"0",
+""
+],
+"DefGreenAmptInfil": [
+"3.5",
+"0.5",
+"0.25",
+" ",
+" ",
+""
+],
+"DefCurveNumInfil": [
+"80",
+"0.5",
+"7",
+" ",
+" ",
+""
+],
+"DefSnowMelt": [
+"34",
+"0.5",
+"0.6",
+"0.0",
+"50.0",
+"0.0"
+],
+"DefADCurve": [
+"1.0",
+"1.0",
+"1.0",
+"1.0",
+"1.0",
+"1.0",
+"1.0",
+"1.0",
+"1.0",
+"1.0"
+],
+"NatADCurve": [
+"0.10",
+"0.35",
+"0.53",
+"0.66",
+"0.75",
+"0.82",
+"0.87",
+"0.92",
+"0.95",
+"0.98"
+],
+"DefSnowpack": [
+"0.001",
+"0.001",
+"32.0",
+"0.10",
+"0.00",
+"0.00",
+"0.00",
+"1.00"
+],
+"RaingageProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "X-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Y-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Rain Format",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "INTENSITY\rVOLUME\rCUMULATIVE"
+},
+{
+"Name": "Time Interval",
+"Style": "esComboEdit",
+"Mask": "emNone",
+"Length": 0,
+"List": "0:01\r0:05\r0:10\r0:15\r0:20\r0:30\r1:00\r6:00\r12:00\r24:00"
+},
+{
+"Name": "Snow Catch Factor",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Data Source",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "TIMESERIES\rFILE"
+},
+{
+"Name": "TIME SERIES:",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": " - Series Name",
+"Style": "esComboEdit",
+"Mask": "emNone",
+"Length": 0,
+"List": ""
+},
+{
+"Name": "DATA FILE:",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": " - File Name",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": " - Station ID",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": " - Rain Units",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "IN\rMM"
+}
+],
+"SubcatchProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "X-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Y-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Rain Gage",
+"Style": "esComboEdit",
+"Mask": "emNoSpace",
+"Length": 0,
+"List": ""
+},
+{
+"Name": "Outlet",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Area",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Width",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "% Slope",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "% Imperv",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "N-Imperv",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "N-Perv",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Dstore-Imperv",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Dstore-Perv",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "%Zero-Imperv",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Subarea Routing",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "OUTLET\rIMPERVIOUS\rPERVIOUS"
+},
+{
+"Name": "Percent Routed",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Infiltration Data",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Groundwater",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Snow Pack",
+"Style": "esComboEdit",
+"Mask": "emNone",
+"Length": 0,
+"List": ""
+},
+{
+"Name": "LID Controls",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Land Uses",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Initial Buildup",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Curb Length",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "N-Perv Pattern",
+"Style": "esComboEdit",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Dstore Pattern",
+"Style": "esComboEdit",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Infil. Pattern",
+"Style": "esComboEdit",
+"Mask": "emNone",
+"Length": 0
+}
+],
+"JunctionProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "X-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Y-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inflows",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Treatment",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Invert El.",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Max. Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Initial Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Surcharge Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Ponded Area",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+}
+],
+"OutfallProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "X-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Y-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inflows",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Treatment",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Invert El.",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Tide Gate",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "NO\rYES"
+},
+{
+"Name": "Route To",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Type",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "FREE\rNORMAL\rFIXED\rTIDAL\rTIMESERIES"
+},
+{
+"Name": "Fixed Outfall",
+"Style": "esHeading"
+},
+{
+"Name": "  Fixed Stage",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Tidal Outfall",
+"Style": "esHeading"
+},
+{
+"Name": "  Curve Name",
+"Style": "esComboEdit",
+"Mask": "emNoSpace",
+"Length": 0,
+"List": ""
+},
+{
+"Name": "Time Series Outfall",
+"Style": "esHeading"
+},
+{
+"Name": "  Series Name",
+"Style": "esComboEdit",
+"Mask": "emNoSpace",
+"Length": 0,
+"List": ""
+}
+],
+"DividerProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "X-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Y-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inflows",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Treatment",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Invert El.",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Max. Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Initial Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Surcharge Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Ponded Area",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Diverted Link",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Type",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "CUTOFF\rTABULAR\rWEIR\rOVERFLOW"
+},
+{
+"Name": "Cutoff Divider",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": "  Cutoff Flow",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Tabular Divider",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": "  Curve Name",
+"Style": "esComboEdit",
+"Mask": "emNoSpace",
+"Length": 0,
+"List": ""
+},
+{
+"Name": "Weir Divider",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": "  Min. Flow",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "  Max. Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "  Coefficient",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+}
+],
+"StorageProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "X-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Y-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inflows",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Treatment",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Invert El.",
+"Style": "esEdit",
+"Mask": "emNumber",
+"Length": 0
+},
+{
+"Name": "Max. Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Initial Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Surcharge Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Evap. Factor",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Seepage Loss",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Storage Shape",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+}
+],
+"ConduitProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Outlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone"
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "Shape",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Max. Depth",
+"Style": "esEdit",
+"Mask": "emPosNumber"
+},
+{
+"Name": "Length",
+"Style": "esEdit",
+"Mask": "emPosNumber"
+},
+{
+"Name": "Roughness",
+"Style": "esEdit",
+"Mask": "emPosNumber"
+},
+{
+"Name": "Inlet Offset",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "Outlet Offset",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "Initial Flow",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Maximum Flow",
+"Style": "esEdit",
+"Mask": "emPosNumber"
+},
+{
+"Name": "Entry Loss Coeff.",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Exit Loss Coeff.",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Avg. Loss Coeff.",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Seepage Loss Rate",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Flap Gate",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "NO\rYES"
+},
+{
+"Name": "Culvert Code",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+},
+{
+"Name": "Inlets",
+"Style": "esButton",
+"Mask": "emNone",
+"Length": 0
+}
+],
+"PumpProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Outlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone"
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "Pump Curve",
+"Style": "esComboEdit",
+"Mask": "emNoSpace",
+"Length": 0,
+"List": ""
+},
+{
+"Name": "Initial Status",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "OFF\rON"
+},
+{
+"Name": "Startup Depth",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Shutoff Depth",
+"Style": "esEdit",
+"Mask": "emNumber"
+}
+],
+"OrificeProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Outlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone"
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "Type",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "SIDE\rBOTTOM"
+},
+{
+"Name": "Shape",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "CIRCULAR\rRECT_CLOSED"
+},
+{
+"Name": "Height",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Width",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Inlet Offset",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Discharge Coeff.",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Flap Gate",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "NO\rYES"
+},
+{
+"Name": "Time to Open/Close",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+}
+],
+"WeirProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Outlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone"
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "Type",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "TRANSVERSE\rSIDEFLOW\rV-NOTCH\rTRAPEZOIDAL\rROADWAY"
+},
+{
+"Name": "Height",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Length",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Side Slope",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Inlet Offset",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Discharge Coeff.",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Flap Gate",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "NO\rYES"
+},
+{
+"Name": "End Contractions",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "0\r1\r2"
+},
+{
+"Name": "End Coeff.",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Can Surcharge",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "NO\rYES"
+},
+{
+"Name": "Coeff. Curve",
+"Style": "esComboEdit",
+"Mask": "emNoSpace",
+"Length": 0,
+"List": ""
+},
+{
+"Name": "Roadway Weir",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": "Road Width",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Road Surface",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "PAVED\rGRAVEL"
+}
+],
+"OutletProps": [
+{
+"Name": "Name",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Inlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Outlet Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Description",
+"Style": "esButton",
+"Mask": "emNone"
+},
+{
+"Name": "Tag",
+"Style": "esEdit",
+"Mask": "emNoSpace"
+},
+{
+"Name": "Inlet Offset",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Flap Gate",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "NO\rYES"
+},
+{
+"Name": "Rating Curve",
+"Style": "esComboList",
+"Mask": "emNone",
+"Length": 0,
+"List": "FUNCTIONAL/DEPTH\rTABULAR/DEPTH\rFUNCTIONAL/HEAD\rTABULAR/HEAD"
+},
+{
+"Name": "Functional Curve",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": "  Coefficient",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "  Exponent",
+"Style": "esEdit",
+"Mask": "emPosNumber",
+"Length": 0
+},
+{
+"Name": "Tabular Curve",
+"Style": "esHeading",
+"Mask": "emNone"
+},
+{
+"Name": "  Curve Name",
+"Style": "esComboEdit",
+"Mask": "emNoSpace",
+"Length": 0,
+"List": ""
+}
+],
+"LabelProps": [
+{
+"Name": "Text",
+"Style": "esEdit",
+"Mask": "emNone"
+},
+{
+"Name": "X-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Y-Coordinate",
+"Style": "esEdit",
+"Mask": "emNumber"
+},
+{
+"Name": "Anchor Node",
+"Style": "esEdit",
+"Mask": "emNoSpace",
+"Length": 0
+},
+{
+"Name": "Font",
+"Style": "esButton",
+"Mask": "emNone"
+}
+],
+"RaingageHint": [
+"User-assigned name of rain gage",
+"X coordinate of rain gage on study area map",
+"Y coordinate of rain gage on study area map",
+"Optional comment or description",
+"Optional category or classification",
+"Type of rainfall data recorded at rain gage",
+"Data recording time interval at rain gage",
+"Correction factor applied to snowfall",
+"Source of rainfall data",
+"",
+"Name of rainfall time series (double-click to edit time series)",
+"",
+"Name of rainfall data file",
+"Station ID for user-prepared file format",
+"Rainfall units for user-prepared file format"
+],
+"SubcatchHint": [
+"User-assigned name of subcatchment",
+"X coordinate of subcatchment centroid on map",
+"Y coordinate of subcatchment centroid on map",
+"Optional comment or description",
+"Optional category or classification",
+"Rain gage assigned to subcatchment",
+"Name of node or another subcatchment that receives runoff",
+"Area of subcatchment",
+"Width of overland flow path",
+"Average surface slope",
+"Percent of impervious area",
+"Mannings N for impervious area",
+"Mannings N for pervious area",
+"Depth of depression storage on impervious area",
+"Depth of depression storage on pervious area",
+"Percent of impervious area with no depression storage",
+"Choice of internal routing between pervious and impervious sub-areas",
+"Percent of runoff routed between sub-areas",
+"Infiltration parameters (click to edit)",
+"Groundwater flow parameters (click to edit)",
+"Name of snow pack parameter set (for snow melt analysis only)",
+"LID controls (click to edit)",
+"Assignment of land uses to subcatchment (click to edit)",
+"Initial pollutant buildup on subcatchment (click to edit)",
+"Curb length (if needed for pollutant buildup functions)",
+"Optional monthly pattern that adjusts pervious Mannings N",
+"Optional monthly pattern that adjusts depression storage",
+"Optional monthly pattern that adjusts infiltration rate"
+],
+"JunctionHint": [
+"User-assigned name of junction",
+"X coordinate of junction on study area map",
+"Y coordinate of junction on study area map",
+"Optional comment or description",
+"Optional category or classification",
+"Click to specify any external inflows received at the junction",
+"Click to specify any pollutant removal supplied at the junction",
+"Elevation of junction's invert",
+"Maximum water depth (i.e., distance from invert to ground surface or 0 to use distance from invert to top of highest connecting link)",
+"Initial water depth in junction",
+"Depth in excess of maximum depth before flooding occurs",
+"Area of ponded water when flooded"
+],
+"OutfallHint": [
+"User-assigned name of outfall",
+"X coordinate of outfall on study area map",
+"Y coordinate of outfall on study area map",
+"Optional comment or description",
+"Optional category or classification",
+"Click to specify any external inflows received at the outfall",
+"Click to specify any pollutant removal supplied at the outfall",
+"Elevation of outfall's invert",
+"Select YES if outfall contains a tide gate to prevent backflow",
+"Subcatchment that outflow is routed onto (leave blank if not applicable)",
+"Type of outfall boundary condition",
+"",
+"Water elevation for a FIXED type of boundary condition",
+"",
+"Name of tidal curve used for a TIDAL boundary condition (after specifing a curve, you can double-click to edit it)",
+"",
+"Name of time series for a TIMESERIES boundary condition (after specifing a time series, you can double-click to edit it)"
+],
+"DividerHint": [
+"User-assigned name of divider",
+"X coordinate of divider on study area map",
+"Y coordinate of divider on study area map",
+"Optional comment or description",
+"Optional category or classification",
+"Click to specify any external inflows received at the divider",
+"Click to specify any pollutant removal supplied at the divider",
+"Elevation of the divider's invert",
+"Maximum water depth (i.e., distance from invert to ground surface or 0 to use distance from invert to top of highest connecting link)",
+"Initial water depth at the divider node",
+"Depth in excess of maximum depth before flooding occurs",
+"Area of ponded water when flooded",
+"Name of link which receives the diverted flow",
+"Type of flow divider",
+"",
+"Cutoff flow value used for a CUTOFF divider (flow units)",
+"",
+"Name of diversion curve used with a TABULAR divider (after specifing a curve, you can double-click to edit it)",
+"",
+"Minimum flow at which diversion begins for a WEIR divider (flow units)",
+"Depth at maximum flow for a WEIR divider",
+"Discharge coefficient for a WEIR divider"
+],
+"StorageHint": [
+"User-assigned name of storage unit",
+"X coordinate of storage unit on study area map",
+"Y coordinate of storage unit on study area map",
+"Optional comment or description",
+"Optional category or classification",
+"Click to specify any external inflows received at the storage unit",
+"Click to specify any pollutant removal supplied at the storage unit",
+"Elevation of the bottom of the storage unit",
+"Maximum depth of the storage unit",
+"Initial depth of water in the storage unit",
+"Depth in excess of maximum depth before flooding occurs",
+"Fraction of evaporation rate realized (e.g., enter 1 for full evaporation or 0 for no evaporation)",
+"Click to provide soil properties that determine seepage loss through the bottom and sloped sides of the storage unit",
+"Click to specify the shape of the unit by relating pool surface area to water level"
+],
+"ConduitHint": [
+"User-assigned name of Conduit",
+"Name of node on the inlet end of conduit ",
+"Name of node on the outlet end of conduit ",
+"Optional comment or description",
+"Optional category or classification",
+"Click to edit the conduit's cross section geometry",
+"Maximum depth of cross section",
+"Conduit length",
+"Manning's roughness coefficient",
+"Height of conduit invert above node invert at inlet end",
+"Height of conduit invert above node invert at outlet end",
+"Initial flow in the conduit (flow units)",
+"Maximum flow allowed - use 0 if not applicable",
+"Coeff. for energy losses at the entrance of the conduit",
+"Coeff. for energy losses at the exit of the conduit",
+"Coeff. for energy losses along the length of the conduit",
+"Rate of seepage loss into surrounding soil",
+"Select YES if a flap gate prevents reverse flow through conduit",
+"Click to select a Culvert Type code (if applicable)",
+"Click to add/edit inlets."
+],
+"PumpHint": [
+"User-assigned name of pump",
+"Name of node on the inlet end of pump",
+"Name of node on the outlet end of pump",
+"Optional comment or description",
+"Optional category or classification",
+"Name of pump curve (or * for ideal pump). After specifing a curve, you can double-click to edit it)",
+"Initial status of the pump (ON or OFF)",
+"Depth at inlet node when pump turns on",
+"Depth at inlet node when pump turns off"
+],
+"OrificeHint": [
+"User-assigned name of orifice",
+"Name of node on the inlet end of orifice",
+"Name of node on the outlet end of orifice",
+"Optional comment or description",
+"Optional category or classification",
+"Type of orifice",
+"Orifice shape",
+"Height of orifice opening when fully open",
+"Width of orifice opening when fully opened",
+"Height of bottom of orifice above invert of inlet node",
+"Discharge coefficient (unitless)",
+"Select YES if orifice contains a flap gate to prevent backflow",
+"Time to open/close a gated orifice (hrs)"
+],
+"WeirHint": [
+"User-assigned name of weir",
+"Name of node on the inlet end of weir",
+"Name of node on the outlet end of weir",
+"Optional comment or description",
+"Optional category or classification",
+"Type of weir",
+"Vertical height of weir opening",
+"Horizontal length of weir crest (or crown for V-NOTCH weir)",
+"Slope (width-to-height) of TRAPEZOIDAL weir side walls",
+"Height of bottom of weir opening from invert of inlet node",
+"Discharge coefficient for central portion of weir",
+"Select YES if weir contains a flap gate to prevent backflow",
+"Number of end contractions",
+"Discharge coefficient for flow through the triangular ends of a TRAPEZOIDAL weir",
+"Select YES if weir can surcharge",
+"Optional name of curve that relates discharge coefficient to head (double-click to edit the curve)",
+"The following properties apply only to ROADWAY weirs.",
+"Width of road lanes and shoulders",
+"Type of road surface"
+],
+"OutletHint": [
+"User-assigned name of outlet",
+"Name of node on the inlet end of outlet",
+"Name of node on the outlet end of outlet",
+"Optional comment or description",
+"Optional category or classification",
+"Height of outlet opening above inlet node invert",
+"Select YES if outlet contains a flap gate to prevent backflow",
+"Method of defining flow as a function of either freeboard depth or head across the outlet",
+"",
+"A-value in expression Outflow = A*y^B for y (= depth or head) in ",
+"B-value in expression Outflow = A*y^B for y (= depth or head) in ",
+"",
+"Name of rating curve that relates outflow to either depth or head (after specifing a curve, you can double-click to edit it)"
+],
+"LabelHint": [
+"Text of the label",
+"X coordinate of upper left corner of the label on the map",
+"Y coordinate of upper left corner of the label on the map",
+"Name of a node or subcatchment to which the label is anchored when map is zoomed (optional)",
+"Click to edit the label's font"
+],
+"MapObjectName": [
+"Subcatchments",
+"Nodes",
+"Links"
+],
+"SysViewNames": [
+"Temperature",
+"Precipitation",
+"Snow Depth",
+"Infiltration",
+"Runoff",
+"DW Inflow",
+"GW Inflow",
+"I&I Inflow",
+"Direct Inflow",
+"Total Inflow",
+"Flooding",
+"Outflow",
+"Storage",
+"Evaporation",
+"PET"
+],
+"SubcatchVariable": [
+{
+"Name": "None",
+"SourceIndex": -1,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Area",
+"SourceIndex": 7,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Width",
+"SourceIndex": 8,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Slope",
+"SourceIndex": 9,
+"DefIntervals": [
+0.5,
+1,
+5,
+10
+]
+},
+{
+"Name": "Imperviousness",
+"SourceIndex": 10,
+"DefIntervals": [
+20,
+40,
+60,
+80
+]
+},
+{
+"Name": "LID Usage",
+"SourceIndex": 21,
+"DefIntervals": [
+1e-05,
+25,
+50,
+75
+]
+},
+{
+"Name": "Total Precip",
+"SourceIndex": 1,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Total Evap",
+"SourceIndex": 3,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Total Infil",
+"SourceIndex": 4,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Total Runoff",
+"SourceIndex": 7,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Peak Runoff",
+"SourceIndex": 9,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Runoff Coeff",
+"SourceIndex": 10,
+"DefIntervals": [
+0.2,
+0.4,
+0.6,
+0.8
+]
+},
+{
+"Name": "Precipitation",
+"SourceIndex": 0,
+"DefIntervals": [
+0.01,
+0.05,
+0.1,
+0.5
+]
+},
+{
+"Name": "Snow Depth",
+"SourceIndex": 1,
+"DefIntervals": [
+0.5,
+1.0,
+3.0,
+6.0
+]
+},
+{
+"Name": "Evaporation",
+"SourceIndex": 2,
+"DefIntervals": [
+0.01,
+0.05,
+0.1,
+0.5
+]
+},
+{
+"Name": "Infiltration",
+"SourceIndex": 3,
+"DefIntervals": [
+0.01,
+0.05,
+0.1,
+0.5
+]
+},
+{
+"Name": "Runoff",
+"SourceIndex": 4,
+"DefIntervals": [
+0.01,
+0.05,
+0.1,
+0.5
+]
+},
+{
+"Name": "GW Flow",
+"SourceIndex": 5,
+"DefIntervals": [
+0.01,
+0.05,
+0.1,
+0.5
+]
+},
+{
+"Name": "GW Elev.",
+"SourceIndex": 6,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Soil Moisture",
+"SourceIndex": 7,
+"DefIntervals": [
+0.1,
+0.2,
+0.3,
+0.4
+]
+},
+{
+"Name": "Washoff",
+"SourceIndex": 8,
+"DefIntervals": [
+0.25,
+0.5,
+0.75,
+1.0
+]
+}
+],
+"NodeVariable": [
+{
+"Name": "None",
+"SourceIndex": -1,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Invert",
+"SourceIndex": 7,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Max Depth",
+"SourceIndex": 3,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Max HGL",
+"SourceIndex": 4,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Max Lat Inflow",
+"SourceIndex": 2,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Lat Inflow Vol",
+"SourceIndex": 6,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Max Flooding",
+"SourceIndex": 2,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Flood Volume",
+"SourceIndex": 5,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Hrs Flooded",
+"SourceIndex": 1,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Depth",
+"SourceIndex": 0,
+"DefIntervals": [
+1,
+5,
+10,
+20
+]
+},
+{
+"Name": "Head",
+"SourceIndex": 1,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Volume",
+"SourceIndex": 2,
+"DefIntervals": [
+100,
+1000,
+10000,
+100000
+]
+},
+{
+"Name": "Lateral Inflow",
+"SourceIndex": 3,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Total Inflow",
+"SourceIndex": 4,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Flooding",
+"SourceIndex": 5,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Quality",
+"SourceIndex": 6,
+"DefIntervals": [
+0.25,
+0.5,
+0.75,
+1.0
+]
+}
+],
+"LinkVariable": [
+{
+"Name": "None",
+"SourceIndex": -1,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Max. Depth",
+"SourceIndex": 6,
+"DefIntervals": [
+0.5,
+1.0,
+2.0,
+4.0
+]
+},
+{
+"Name": "Roughness",
+"SourceIndex": 8,
+"DefIntervals": [
+0.001,
+0.005,
+0.01,
+0.1
+]
+},
+{
+"Name": "Slope",
+"SourceIndex": 120,
+"DefIntervals": [
+0.0,
+1,
+5,
+10
+]
+},
+{
+"Name": "Max Flow",
+"SourceIndex": 2,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Max Velocity",
+"SourceIndex": 5,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Max Capacity",
+"SourceIndex": 7,
+"DefIntervals": [
+0.2,
+0.4,
+0.6,
+0.8
+]
+},
+{
+"Name": "Hrs Surcharged",
+"SourceIndex": 1,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Hrs Limiting",
+"SourceIndex": 5,
+"DefIntervals": [
+0,
+0,
+0,
+0
+]
+},
+{
+"Name": "Flow",
+"SourceIndex": 0,
+"DefIntervals": [
+25,
+50,
+75,
+100
+]
+},
+{
+"Name": "Depth",
+"SourceIndex": 1,
+"DefIntervals": [
+0.5,
+1.0,
+2.0,
+4.0
+]
+},
+{
+"Name": "Velocity",
+"SourceIndex": 2,
+"DefIntervals": [
+0.01,
+0.1,
+1.0,
+2.0
+]
+},
+{
+"Name": "Volume",
+"SourceIndex": 3,
+"DefIntervals": [
+100,
+1000,
+10000,
+100000
+]
+},
+{
+"Name": "Capacity",
+"SourceIndex": 4,
+"DefIntervals": [
+0.25,
+0.5,
+0.75,
+1.0
+]
+},
+{
+"Name": "Quality",
+"SourceIndex": 5,
+"DefIntervals": [
+0.25,
+0.5,
+0.75,
+1.0
+]
+}
+],
+"BaseSubcatchUnits": [
+[
+"",
+""
+],
+[
+"ac",
+"ha"
+],
+[
+"ft",
+"m"
+],
+[
+"%",
+"%"
+],
+[
+"%",
+"%"
+],
+[
+"%",
+"%"
+],
+[
+"in",
+"mm"
+],
+[
+"in",
+"mm"
+],
+[
+"in",
+"mm"
+],
+[
+"in",
+"mm"
+],
+[
+"in/hr",
+"mm/hr"
+],
+[
+"",
+""
+],
+[
+"in/hr",
+"mm/hr"
+],
+[
+"in",
+"mm"
+],
+[
+"in/day",
+"mm/day"
+],
+[
+"in/hr",
+"mm/hr"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"ft",
+"m"
+],
+[
+"",
+""
+],
+[
+"mg/L",
+"mg/L"
+]
+],
+"BaseNodeUnits": [
+[
+"",
+""
+],
+[
+"ft",
+"m"
+],
+[
+"ft",
+"m"
+],
+[
+"ft",
+"m"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"Mgal",
+"Mltr"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"Mgal",
+"Mltr"
+],
+[
+"",
+""
+],
+[
+"ft",
+"m"
+],
+[
+"ft",
+"m"
+],
+[
+"ft³",
+"m³"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"mg/L",
+"mg/L"
+]
+],
+"BaseLinkUnits": [
+[
+"",
+""
+],
+[
+"ft",
+"m"
+],
+[
+"",
+""
+],
+[
+"%",
+"%"
+],
+[
+"CFS",
+"CMS"
+],
+[
+"fps",
+"m/s"
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"",
+""
+],
+[
+"CFS",
+"CMS"
+],
+[
+"ft",
+"m"
+],
+[
+"fps",
+"m/s"
+],
+[
+"ft³",
+"m³"
+],
+[
+"",
+""
+],
+[
+"mg/L",
+"mg/L"
+]
+]
+}
+}

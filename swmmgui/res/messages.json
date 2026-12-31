@@ -1,0 +1,168 @@
+{
+"errors": {
+"101": "memory allocation error.",
+"103": "cannot solve KW equations for Link ….",
+"105": "cannot open ODE solver.",
+"107": "cannot compute a valid time step.",
+"108": "ambiguous outlet ID name for Subcatchment ….",
+"109": "invalid parameter values for Aquifer ….",
+"110": "ground elevation is below water table for Subcatchment ….",
+"111": "invalid length for Conduit ….",
+"112": "elevation drop exceeds length for Conduit ….",
+"113": "invalid roughness for Conduit ….",
+"114": "invalid number of barrels for Conduit ….",
+"115": "adverse slope for Conduit ….",
+"117": "no cross section defined for Link ….",
+"119": "invalid cross section for Link ….",
+"121": "missing or invalid pump curve assigned to Pump ….",
+"122": "startup depth not higher than shutoff depth for Pump ….",
+"131": "the following links form cyclic loops in the drainage system:",
+"133": "Node … has more than one outlet link.",
+"134": "Node … has illegal DUMMY link connections.",
+"135": "Divider … does not have two outlet links.",
+"136": "Divider … has invalid diversion link.",
+"137": "Weir Divider … has invalid parameters.",
+"138": "Node … has initial depth greater than maximum depth.",
+"139": "Regulator … is the outlet of a non-storage node.",
+"140": "Storage node … has negative volume at full depth.",
+"141": "Outfall … has more than 1 inlet link or an outlet link.",
+"143": "Regulator … has invalid cross-section shape.",
+"145": "Drainage system has no acceptable outlet nodes.",
+"151": "a Unit Hydrograph in set … has invalid time base.",
+"153": "a Unit Hydrograph in set … has invalid response ratios.",
+"155": "invalid sewer area for RDII at node ….",
+"156": "ambiguous station ID for Rain Gage ….",
+"157": "inconsistent rainfall format for Rain Gage ….",
+"158": "time series for Rain Gage … is also used by another object.",
+"159": "recording interval greater than time series interval for Rain Gage ….",
+"161": "cyclic dependency in treatment functions at node ….",
+"171": "Curve … has invalid or out of sequence data.",
+"173": "Time Series … has its data out of sequence.",
+"181": "invalid Snow Melt Climatology parameters.",
+"182": "invalid parameters for Snow Pack ….",
+"183": "no type specified for LID ….",
+"184": "missing layer for LID ….",
+"185": "invalid parameter value for LID ….",
+"187": "LID area exceeds total area for Subcatchment ….",
+"188": "LID capture area exceeds total impervious area for Subcatchment ….",
+"191": "simulation start date comes after ending date.",
+"193": "report start date comes after ending date.",
+"195": "reporting time step or duration is less than routing time step.",
+"200": "one or more errors in input file.",
+"201": "too many characters in input line",
+"203": "too few items",
+"205": "invalid keyword …",
+"207": "duplicate ID name …",
+"209": "undefined object …",
+"211": "invalid number …",
+"213": "invalid date/time …",
+"217": "control rule clause invalid or out of sequence",
+"219": "data provided for unidentified transect",
+"221": "transect station out of sequence",
+"223": "Transect … has too few stations.",
+"225": "Transect … has too many stations.",
+"227": "Transect … has no Manning's N.",
+"229": "Transect … has invalid overbank locations.",
+"231": "Transect … has no depth.",
+"233": "invalid math expression",
+"235": "invalid infiltration parameters",
+"301": "files share same names.",
+"303": "cannot open input file.",
+"305": "cannot open report file.",
+"307": "cannot open binary results file.",
+"308": "amount of output produced will exceed maximum file size.",
+"309": "error writing to binary results file.",
+"311": "error reading from binary results file.",
+"313": "cannot open scratch rainfall interface file.",
+"315": "cannot open rainfall interface file ….",
+"317": "cannot open rainfall data file ….",
+"318": "the following line is out of sequence in rainfall data file ….",
+"319": "unknown format for rainfall data file ….",
+"320": "invalid format for rainfall interface file.",
+"321": "no data in rainfall interface file for gage ….",
+"323": "cannot open runoff interface file ….",
+"325": "incompatible data found in runoff interface file.",
+"327": "attempting to read beyond end of runoff interface file.",
+"329": "error in reading from runoff interface file.",
+"331": "cannot open hot start interface file ….",
+"333": "incompatible data found in hot start interface file.",
+"335": "error in reading from hot start interface file.",
+"336": "no climate file specified for evaporation and/or wind speed.",
+"337": "cannot open climate file ….",
+"338": "error in reading from climate file ….",
+"339": "attempt to read beyond end of climate file ….",
+"341": "cannot open scratch RDII interface file.",
+"343": "cannot open RDII interface file ….",
+"345": "invalid format for RDII interface file.",
+"351": "cannot open routing interface file ….",
+"353": "invalid format for routing interface file ….",
+"355": "mis-matched names in routing interface file ….",
+"357": "inflows and outflows interface files have same name.",
+"361": "could not open external file used for Time Series ….",
+"363": "invalid data in external file used for Time Series ….",
+"500": "System exception thrown.",
+"501": "project not opened.",
+"502": "simulation not started.",
+"503": "simulation not ended.",
+"504": "invalid object type.",
+"505": "invalid object index.",
+"506": "invalid object name.",
+"507": "invalid property type.",
+"508": "invalid property value.",
+"509": "invalid time period."
+},
+"warnings": [
+[
+"WARNING 01",
+"wet weather time step reduced to recording interval for Rain Gage"
+],
+[
+"WARNING 02",
+"maximum depth increased for Node"
+],
+[
+"WARNING 03",
+"negative offset ignored for Link"
+],
+[
+"WARNING 04",
+"minimum elevation drop used for Conduit"
+],
+[
+"WARNING 05",
+"minimum slope used for Conduit"
+],
+[
+"WARNING 06",
+"dry weather time step increased to the wet weather time step"
+],
+[
+"WARNING 07",
+"routing time step reduced to the wet weather time step"
+],
+[
+"WARNING 08",
+"elevation drop exceeds length for Conduit"
+],
+[
+"WARNING 09",
+"time series interval greater than recording interval for Rain Gage"
+],
+[
+"WARNING 10",
+"crest elevation is below downstream invert for regulator Link"
+],
+[
+"WARNING 10",
+"crest elevation raised to downstream invert for regulator Link"
+],
+[
+"WARNING 11",
+"non-matching attributes in Control Rule"
+],
+[
+"WARNING 12",
+"inlet removed due to unsupported shape for Conduit"
+]
+]
+}
