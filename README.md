@@ -30,4 +30,6 @@ Aplikasi ini untuk Mac Apple Silicon dengan macOS 14.4 atau lebih baru. Sejauh i
 
 ## Lisensi
 
-Mesin hitung, tata letak formulir, dan ikon berasal dari EPA SWMM 5.2.4, perangkat lunak domain publik dari U.S. EPA. Aplikasi memuat Qt/PySide6 (LGPLv3) dan Python (PSF License).
+- **Kode antarmuka macOS** (kode Python di `swmmgui/`, `tests/`, `tools/`, dan `build_app/`): lisensi MIT, lihat [LICENSE](LICENSE).
+- **Bagian yang berasal dari EPA SWMM 5.2.4** (mesin hitung di `engine/src/` dan `swmmgui/bin/`, serta tata letak formulir, teks, ikon, dan gambar di `swmmgui/res/`): karya U.S. EPA yang berstatus domain publik. Lisensi MIT di atas tidak mengklaim hak cipta atas bagian ini.
+- **Aplikasi jadi** juga memuat Qt/PySide6 (LGPLv3) dan Python (PSF License).
